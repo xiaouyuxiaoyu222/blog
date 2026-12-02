@@ -1,6 +1,6 @@
 ---
 title: 
-title: IMicroeconomics-Lesson11：生产技术与生产函数、等产量曲线、边际产品、边际技术替代率
+title: IMicroeconomics-Lesson11：生产技术与生产函数、等产量曲线、边际产品、边际技术替代率等
 published: 2026-11-23
 description: 第23—25讲：生产技术与生产函数、等产量曲线、边际产品、边际技术替代率、规模报酬与规模弹性、短期和长期利润最大化及供给函数
 tags: [中级微观经济学]
